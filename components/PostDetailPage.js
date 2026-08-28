@@ -121,7 +121,7 @@ export default function PostPage({ params }) {
               <div className="post-updated">Last updated: {formatDate(post.date)} 2:26 am</div>
             </div>
             <div className="post-share-top" aria-label="Article sharing">
-              <span>⇱ Share</span>
+              <span>Share</span>
               <a href="#" aria-label="Facebook">f</a>
               <a href="#" aria-label="X">𝕏</a>
               <a href="#" aria-label="Copy link">↗</a>
@@ -200,7 +200,7 @@ export default function PostPage({ params }) {
             
 
               <div className="post-bottom-share">
-                <strong>⇱ Share This Article</strong>
+                <strong>Share This Article</strong>
                 <div><a href="#">f Facebook</a><a href="#">𝕏</a><a href="#">↗</a><a href="#">▣</a><a href="#">•••</a></div>
               </div>
 
