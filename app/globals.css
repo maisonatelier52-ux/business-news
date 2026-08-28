@@ -2949,6 +2949,16 @@ body { background: var(--paper); }
    
     font-size: 7px;
     }
+    .side-menu-panel {
+    
+    z-index: 61;
+    
+}
+.foxiz-header-shell {
+    
+    z-index: 60;
+ 
+}
 }
 
 
